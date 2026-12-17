@@ -48,4 +48,4 @@ Mở `helmet_ssd_resnet50_fpn.ipynb` trên Kaggle, bật GPU T4 và Internet r�
 - W. Liu et al., "SSD: Single Shot MultiBox Detector", ECCV 2016.
 - T.-Y. Lin et al., "Feature Pyramid Networks for Object Detection", CVPR 2017.
 
-Đồ án môn học, nhóm 2 người, Đại học Bách khoa Hà Nội.
+Đồ án môn học, Đại học Bách khoa Hà Nội.
